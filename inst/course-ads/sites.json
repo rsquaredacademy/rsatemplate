@@ -1,0 +1,232 @@
+{
+  "base": "https://app.rsquaredacademy.com",
+  "courses": {
+    "intro-r": {
+      "title": "Introduction to R",
+      "live": true
+    },
+    "dplyr": {
+      "title": "Data Wrangling with dplyr",
+      "live": true
+    },
+    "ggplot2": {
+      "title": "Data Viz with ggplot2",
+      "live": true
+    },
+    "intro-sql": {
+      "title": "Intro to SQL",
+      "live": true
+    },
+    "intro-python": {
+      "title": "Introduction to Python",
+      "live": true
+    },
+    "rfm": {
+      "title": "Customer segmentation with RFM",
+      "live": false,
+      "launch": "2027-01-26"
+    }
+  },
+  "defaultSentence": "Free interactive courses with business data, in your browser.",
+  "sites": {
+    "olsrr": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "blorr": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "rbin": {
+      "topic": "R",
+      "courses": [
+        "dplyr",
+        "intro-r"
+      ]
+    },
+    "descriptr": {
+      "topic": "R",
+      "courses": [
+        "dplyr",
+        "ggplot2"
+      ]
+    },
+    "inferr": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "vistributions": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "ggplot2"
+      ]
+    },
+    "standby": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "xplorerr": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "ggplot2"
+      ]
+    },
+    "yahoofinancer": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "rfm": {
+      "topic": "RFM analysis",
+      "courses": [
+        "dplyr"
+      ],
+      "soon": [
+        "rfm"
+      ],
+      "sentence": "Segment customers by recency, frequency and spend. Start with dplyr now; our RFM course is coming.",
+      "side": {
+        "h": "Write the code.<br>See the scores.",
+        "p": "Learn the R behind it, free. Our RFM course launches 2027-01-26.",
+        "options": [
+          "Write the code. See the scores.",
+          "From RFM score to strategy.",
+          "Score customers. Plan what comes next."
+        ]
+      },
+      "hero": {
+        "h": "Write the code.<br>See the scores.",
+        "options": [
+          "Write the code. See the scores.",
+          "Stop reading about RFM. Start building it.",
+          "Segment customers, hands-on."
+        ]
+      },
+      "snippet": "rfm"
+    },
+    "rfmkit": {
+      "topic": "RFM analysis",
+      "courses": [
+        "intro-python"
+      ],
+      "soon": [
+        "rfm"
+      ],
+      "sentence": "Segment customers by recency, frequency and spend. Start with Python now; our RFM course is coming.",
+      "side": {
+        "h": "Write the code.<br>See the scores.",
+        "p": "Learn the R behind it, free. Our RFM course launches 2027-01-26.",
+        "options": [
+          "Write the code. See the scores.",
+          "From RFM score to strategy.",
+          "Score customers. Plan what comes next."
+        ]
+      },
+      "hero": {
+        "h": "Write the code.<br>See the scores.",
+        "options": [
+          "Write the code. See the scores.",
+          "Stop reading about RFM. Start building it.",
+          "Segment customers, hands-on."
+        ]
+      },
+      "snippet": "rfm"
+    },
+    "blog": {
+      "topic": "R",
+      "courses": [
+        "intro-r",
+        "dplyr"
+      ]
+    },
+    "ebook-intro-r": {
+      "topic": "R",
+      "courses": [
+        "intro-r"
+      ]
+    },
+    "ebook-data-wrangling": {
+      "topic": "data wrangling in R",
+      "courses": [
+        "dplyr"
+      ]
+    },
+    "ebook-viz-ggplot2": {
+      "topic": "charts in R",
+      "courses": [
+        "ggplot2"
+      ]
+    },
+    "ebook-viz-base": {
+      "topic": "charts in R",
+      "courses": [
+        "ggplot2",
+        "intro-r"
+      ]
+    },
+    "ebook-rdbsql": {
+      "topic": "SQL",
+      "courses": [
+        "intro-sql"
+      ],
+      "side": {
+        "h": "Write the query.<br>See the result.",
+        "p": "Free SQL, R and Python courses, in your browser."
+      },
+      "hero": {
+        "h": "Write the query.<br>See the result."
+      }
+    },
+    "ebook-bash-intro": {
+      "topic": "data skills",
+      "courses": [
+        "intro-sql",
+        "intro-python"
+      ],
+      "note": "Aravind OK 2026-11-29: Intro to SQL + Intro to Python",
+      "side": {
+        "h": "Write the code.<br>See the result.",
+        "p": "Free SQL, R and Python courses, in your browser."
+      },
+      "hero": {
+        "h": "Write the code.<br>See the result."
+      }
+    }
+  },
+  "copy": {
+    "side": {
+      "h": "Write the code.<br>See the result.",
+      "p": "Free interactive courses with business data, in your browser.",
+      "options": [
+        "Write the code. See the result.",
+        "Stop reading. Start writing code.",
+        "Write it. Run it. Learn it."
+      ]
+    },
+    "hero": {
+      "h": "Write the code.<br>See the result.",
+      "options": [
+        "Write the code. See the result.",
+        "Your next skill, hands-on.",
+        "Write it. Run it. Learn it."
+      ]
+    },
+    "snippet": "generic"
+  }
+}

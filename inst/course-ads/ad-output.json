@@ -1,0 +1,50 @@
+{
+  "generic": {
+    "file": "orders.R",
+    "source": "ShopVibe orders (course data), 9,500 orders",
+    "code": ["library(dplyr)", "read.csv(\"orders.csv\") |>", "  count(payment_method) |>", "  slice_max(n, n = 3)"],
+    "codeWide": ["library(dplyr)", "read.csv(\"orders.csv\") |>", "  count(payment_method) |>", "  slice_max(n, n = 3)"],
+    "outLines": ["  payment_method    n", "1            UPI 4967", "2    Credit Card 2487", "3     Debit Card 1282"],
+    "rows": [
+      {
+        "label": "UPI",
+        "value": 4967,
+        "text": "4967"
+      },
+      {
+        "label": "Credit Card",
+        "value": 2487,
+        "text": "2487"
+      },
+      {
+        "label": "Debit Card",
+        "value": 1282,
+        "text": "1282"
+      }
+    ]
+  },
+  "rfm": {
+    "file": "rfm.R",
+    "source": "rfm::rfm_data_orders (995 customers)",
+    "head": "# A tibble: 995 × 11",
+    "table": ["customer_id", "rfm_score"],
+    "code": ["rfm_data_orders |>", "  rfm_table_order(customer_id,", "    order_date, revenue,", "    as.Date(\"2006-12-31\"))"],
+    "rows": [
+      {
+        "label": "Abbey O'Reilly",
+        "value": 343,
+        "text": "343"
+      },
+      {
+        "label": "Add Senger",
+        "value": 412,
+        "text": "412"
+      },
+      {
+        "label": "Aden Lesch",
+        "value": 323,
+        "text": "323"
+      }
+    ]
+  }
+}

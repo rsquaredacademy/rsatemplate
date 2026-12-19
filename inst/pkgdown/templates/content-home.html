@@ -34,12 +34,14 @@
   </main>
 
   <aside class="col-md-3 rsa-home-sidebar">
+{{#yaml}}{{#course_topic}}
     <div class="rsa-course-card">
       <span class="rsa-course-kicker">Free interactive course</span>
-      <h2 class="rsa-course-title">Learn {{#yaml}}{{#course_topic}}{{.}}{{/course_topic}}{{/yaml}} hands-on</h2>
+      <h2 class="rsa-course-title">Learn {{course_topic}} hands-on</h2>
       <p class="rsa-course-desc">Free interactive course, runs in your browser. Practise each concept with guided feedback and real data.</p>
-      <a class="rsa-course-link" href="{{#yaml}}{{#course_url}}{{.}}{{/course_url}}{{/yaml}}?utm_source=pkgdown&amp;utm_medium=sidebar&amp;utm_campaign={{#package}}{{name}}{{/package}}" target="_blank" rel="noopener">Start interactive course →</a>
+      <a class="rsa-course-link" href="{{course_url}}?utm_source=pkgdown&amp;utm_medium=sidebar&amp;utm_campaign={{#package}}{{name}}{{/package}}" target="_blank" rel="noopener">Start interactive course →</a>
     </div>
+{{/course_topic}}{{/yaml}}
 {{#sidebar}}
 {{{.}}}
 {{/sidebar}}

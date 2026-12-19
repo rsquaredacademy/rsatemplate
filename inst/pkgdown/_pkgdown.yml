@@ -23,9 +23,8 @@ template:
     site_url: ""
     # Optional hero paragraph on the home page.
     hero_description: "Open-source R package documentation from Rsquared Academy."
-    # Home sidebar course card. Set both values per package.
-    course_topic: "this package"
-    course_url: "https://app.rsquaredacademy.com/"
+    # Home sidebar course card. Off by default. Set `course_topic` and
+    # `course_url` only for a course that exists and is open.
     # Optional development install line in the hero card, e.g.
     # "rsquaredacademy/olsrr". Leave empty to hide it.
     dev_repo: ""

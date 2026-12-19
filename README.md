@@ -27,14 +27,12 @@ template:
   params:
     site_url: https://olsrr.rsquaredacademy.com
     hero_description: Tools for building ordinary least squares regression models.
-    course_topic: OLS regression
-    course_url: https://app.rsquaredacademy.com
     dev_repo: rsquaredacademy/olsrr   # optional
 ```
 
 `site_url` is required for the canonical tag. It is the same value as `url`
-(pkgdown needs both). `course_topic` and `course_url` drive the home sidebar
-card; the UTM campaign is filled in automatically from the package name.
+(pkgdown needs both). `course_topic` and `course_url` are optional and add a course
+card to the home sidebar. Set them only for a course that exists and is open; the UTM campaign is filled in automatically from the package name.
 `dev_repo` adds the `pak::pak()` line to the install card and can be omitted.
 
 3. Build the site:
